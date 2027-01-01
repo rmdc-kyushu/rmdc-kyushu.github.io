@@ -147,6 +147,7 @@ a:hover { color: var(--main-dark); text-decoration-thickness: 2px; }
 .page-head h1 { font-size: 60px; font-weight: 800; letter-spacing: -.035em; line-height: 1.25; }
 .page-head p { margin-top: var(--gap-s); max-width: 44em; }
 .aim { margin-top: var(--gap-s); max-width: 46em; }
+.page-head .theme { font-size: 28px; font-weight: 700; line-height: 1.5; letter-spacing: -.02em; color: var(--ink); max-width: 34em; word-break: auto-phrase; }
 .page-head .aim .inner p { margin-top: 0; }
 .page-head .aim .inner p + p { margin-top: 14px; }
 .page-body { padding-bottom: var(--gap-l); }
@@ -301,6 +302,7 @@ summary:hover { color: var(--main); }
   .orgs dd { margin-bottom: 18px; flex-direction: column; }
   .page-head { padding: 48px 0 40px; }
   .page-head h1 { font-size: 36px; }
+  .page-head .theme { font-size: 21px; }
   .years { padding-bottom: 36px; }
   .work, .work.noimg { display: block; padding: 48px 0; }
   .work h2 { font-size: 24px; }
