@@ -170,7 +170,7 @@ summary:hover { color: var(--main); }
 .jury h4 { font-size: 16px; }
 .jury p + p { margin-top: 10px; }
 
-.years { display: flex; flex-wrap: wrap; gap: 4px 18px; font-variant-numeric: tabular-nums; font-weight: 600; padding-bottom: 56px; }
+.years { display: flex; flex-wrap: wrap; gap: 4px 15px; font-variant-numeric: tabular-nums; font-weight: 600; padding-bottom: 56px; }
 .years a { color: var(--ink); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
 .years a:hover { color: var(--main); }
 .years a[aria-current] { color: var(--main); border-color: var(--main); }
@@ -202,6 +202,25 @@ summary:hover { color: var(--main); }
 .arch img { width: 96px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; }
 .arch .t { font-weight: 700; color: var(--ink); font-size: 18px; line-height: 1.6; }
 .arch .s { font-size: 15px; line-height: 1.75; margin-top: 4px; }
+
+.hist { margin-top: 120px; scroll-margin-top: 100px; }
+.hist h2 { margin-bottom: 40px; }
+.hist table { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); font-size: 16px; line-height: 1.6; }
+.hist th, .hist td { text-align: left; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.hist th { font-weight: 700; }
+.hist td:last-child, .hist th:last-child { text-align: right; padding-right: 0; }
+.hist table + p { margin-top: 20px; font-size: 15px; }
+@media (max-width: 720px) {
+  .hist { margin-top: 76px; }
+  .hist thead { display: none; }
+  .hist tr { display: grid; grid-template-columns: 64px 1fr auto; gap: 0 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .hist th, .hist td { padding: 0; border: 0; }
+  .hist th { grid-row: 1 / 4; }
+  .hist td:nth-child(2) { display: none; }
+  .hist td:nth-child(4), .hist td:nth-child(5) { grid-column: 2 / 4; }
+  .hist td:nth-child(5)::before { content: "審査委員長　"; }
+  .hist td:last-child { grid-column: 3; grid-row: 1; }
+}
 
 /* ---------- フッター ---------- */
 .site-foot { border-top: 1px solid var(--line); padding: 56px 0 72px; font-size: 15px; }
