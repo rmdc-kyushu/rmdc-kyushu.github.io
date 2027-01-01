@@ -1,0 +1,13 @@
+# 公開しないもの（元画像・別案・作業用ファイル）
+/20[0-9][0-9]/
+/img/
+/drafts/
+/Claude outputs/
+/非公開/
+.DS_Store
+/*.xlsx
+/*.xls
+/*.docx
+/*.doc
+/*.pdf
+/*.zip
