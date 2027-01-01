@@ -146,6 +146,9 @@ a:hover { color: var(--main-dark); text-decoration-thickness: 2px; }
 .page-head { padding: 84px 0 64px; }
 .page-head h1 { font-size: 60px; font-weight: 800; letter-spacing: -.035em; line-height: 1.25; }
 .page-head p { margin-top: var(--gap-s); max-width: 44em; }
+.aim { margin-top: var(--gap-s); max-width: 46em; }
+.page-head .aim .inner p { margin-top: 0; }
+.page-head .aim .inner p + p { margin-top: 14px; }
 .page-body { padding-bottom: var(--gap-l); }
 .block { display: grid; grid-template-columns: 4fr 8fr; gap: 24px 64px; padding: 56px 0; border-top: 1px solid var(--line); }
 .block > h2 { font-size: 28px; font-weight: 800; letter-spacing: -.02em; }
