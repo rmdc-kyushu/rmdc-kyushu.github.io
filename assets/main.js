@@ -48,9 +48,9 @@ addEventListener('hashchange', open); open();
       <p class="v-count" aria-live="polite"></p>`;
     document.body.append(box);
     const img = box.querySelector('img'), count = box.querySelector('.v-count');
-    let list = [], now = 0, poster = false;
+    let list = [], now = 0;
 
-    const zoomable = () => poster && !box.classList.contains('zoomed') && img.naturalWidth > img.clientWidth * 1.15;
+    const zoomable = () => !box.classList.contains('zoomed') && img.naturalWidth > img.clientWidth * 1.15;
     const fit = () => {
       if (!img.naturalWidth) return;
       img.style.setProperty('--r', img.naturalWidth / img.naturalHeight);
@@ -63,7 +63,7 @@ addEventListener('hashchange', open); open();
       now = (i + list.length) % list.length;
       const thumb = list[now].querySelector('img');
       img.style.setProperty('--r', thumb.width / thumb.height);
-      img.style.setProperty('--max', 'none');
+      img.style.setProperty('--max', '9999px');
       img.style.backgroundImage = `url("${thumb.currentSrc || thumb.src}")`;  // 大きい画像が届くまでの代わり
       img.removeAttribute('src');
       img.src = list[now].href;
@@ -81,9 +81,9 @@ addEventListener('hashchange', open); open();
       const a = e.target.closest('a[href$=".webp"]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;  // 別タブで開きたい人の操作はそのまま
       e.preventDefault();
-      list = linksOf(g); poster = g.matches('.work-posters');
+      list = linksOf(g);
       box.classList.toggle('single', list.length < 2);
-      box.setAttribute('aria-label', poster ? 'ポスターの拡大表示' : '写真の拡大表示');
+      box.setAttribute('aria-label', g.matches('.work-posters') ? 'ポスターの拡大表示' : '写真の拡大表示');
       box.showModal();
       show(list.indexOf(a));
       history.pushState({ viewer: true }, '');   // スマホの「戻る」で閉じられるようにする
