@@ -141,6 +141,7 @@ a:hover { color: var(--main-dark); text-decoration-thickness: 2px; }
 .reel a { scroll-snap-align: start; text-decoration: none; color: var(--body); font-size: 14px; line-height: 1.55; }
 .reel img { width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; }
 .reel b { display: block; color: var(--ink); font-size: 24px; font-weight: 800; letter-spacing: -.03em; margin-top: 12px; }
+.reel small { display: block; margin-top: 4px; font-size: 13px; }
 .reel a:hover { color: var(--main); text-decoration: underline; }
 .orgs { display: grid; grid-template-columns: 6em 1fr; gap: 16px 24px; }
 .orgs dt { font-weight: 700; }
