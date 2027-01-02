@@ -178,6 +178,7 @@ summary:hover { color: var(--main); }
 .work { display: grid; grid-template-columns: 6fr 6fr; gap: 56px; padding: 72px 0; border-top: 1px solid var(--line); align-items: start; }
 .work:first-of-type { border-top: 2px solid var(--ink); }
 .work.top { grid-template-columns: 7fr 5fr; }
+.work.small { grid-template-columns: 372px 1fr; }
 .work-posters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .work-posters a { display: block; }
 .work-posters a:hover img { border-color: var(--main); }
@@ -257,6 +258,7 @@ summary:hover { color: var(--main); }
   .hero-row .btns { margin-top: 24px; }
   .work-info { margin-top: 32px; }
   .work-posters { max-width: 640px; }
+  .work.small .work-posters { max-width: 372px; }
   .winner, .theme-body { grid-template-columns: 1fr; gap: 40px; }
   .ranks li { grid-template-columns: 1fr; gap: 2px; }
 }
