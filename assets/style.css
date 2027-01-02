@@ -88,12 +88,14 @@ a:hover { color: var(--main-dark); text-decoration-thickness: 2px; }
 .wall { display: grid; grid-template-columns: 2.1fr 1.55fr repeat(5, 1fr); gap: 20px; align-items: end; margin-top: 44px; }
 .wall li { display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: 0; }
 .wall a { display: grid; grid-template-rows: subgrid; grid-row: span 2; color: var(--ink); text-decoration: none; }
-.wall img { align-self: end; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; box-shadow: var(--shadow); }
+.wall img { align-self: end; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; box-shadow: var(--shadow); outline: 1px solid var(--line); outline-offset: -1px; }
 .wall b, .wall span { display: block; font-size: 14px; line-height: 1.5; }
 .wall b { color: var(--main); font-weight: 700; }
 .wall b:first-child { margin-top: 16px; }
 .wall span { font-weight: 700; word-break: auto-phrase; }
-.wall a:hover span { text-decoration: underline; }
+.wall a:hover div > span { text-decoration: underline; }
+.wall small { display: block; margin-top: 4px; color: var(--body); }
+.wall small, .wall small span { font-size: 13px; font-weight: 400; line-height: 1.6; }
 
 /* ---------- トップ：各章 ---------- */
 .split { display: grid; grid-template-columns: 4fr 8fr; gap: 40px 64px; }
@@ -243,6 +245,11 @@ summary:hover { color: var(--main); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ---------- タブレット ---------- */
+@media (max-width: 1160px) {
+  .wall { grid-template-columns: repeat(6, 1fr); }
+  .wall li:nth-child(-n+2) { grid-column: span 3; }
+  .wall li:nth-child(n+3) { grid-column: span 2; }
+}
 @media (max-width: 1020px) {
   .nav { display: none; }
   .menu { display: block; border: 0 !important; }
@@ -253,9 +260,6 @@ summary:hover { color: var(--main); }
   .menu nav { position: absolute; left: 0; right: 0; top: 68px; background: #fff; border-block: 1px solid var(--line); padding: 12px 40px 24px; }
   .menu nav a { display: block; padding: 12px 0; color: var(--ink); text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--line); }
   .menu nav a[aria-current] { color: var(--main); }
-  .wall { grid-template-columns: repeat(6, 1fr); }
-  .wall li:nth-child(-n+2) { grid-column: span 3; }
-  .wall li:nth-child(n+3) { grid-column: span 2; }
   .hero-row, .work, .work.top { display: block; }
   .hero-row .btns { margin-top: 24px; }
   .work-info { margin-top: 32px; }
