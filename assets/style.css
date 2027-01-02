@@ -86,11 +86,13 @@ a:hover { color: var(--main-dark); text-decoration-thickness: 2px; }
 .hero-row { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-top: 22px; }
 .hero-row p { max-width: 34em; }
 .wall { display: grid; grid-template-columns: 2.1fr 1.55fr repeat(5, 1fr); gap: 20px; align-items: end; margin-top: 44px; }
-.wall a { display: block; color: var(--ink); text-decoration: none; }
-.wall img { width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; box-shadow: var(--shadow); }
+.wall li { display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: 0; }
+.wall a { display: grid; grid-template-rows: subgrid; grid-row: span 2; color: var(--ink); text-decoration: none; }
+.wall img { align-self: end; width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; box-shadow: var(--shadow); }
 .wall b, .wall span { display: block; font-size: 14px; line-height: 1.5; }
-.wall b { margin-top: 16px; color: var(--main); font-weight: 700; }
-.wall span { font-weight: 700; height: 3em; overflow: hidden; word-break: auto-phrase; }
+.wall b { color: var(--main); font-weight: 700; }
+.wall b:first-child { margin-top: 16px; }
+.wall span { font-weight: 700; word-break: auto-phrase; }
 .wall a:hover span { text-decoration: underline; }
 
 /* ---------- トップ：各章 ---------- */
@@ -276,7 +278,6 @@ summary:hover { color: var(--main); }
   .wall { gap: 16px 14px; margin-top: 32px; }
   .wall li:nth-child(1) { grid-column: 1 / -1; }
   .wall li:nth-child(n+2) { grid-column: span 3; }
-  .wall span { height: auto; }
   .btn { padding: 13px 20px; }
   .menu nav { padding-inline: 20px; }
   .split, .block, .site-foot .wrap { grid-template-columns: 1fr; gap: 24px; }
